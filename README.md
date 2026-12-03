@@ -52,14 +52,6 @@ Engineered a machine learning classification pipeline to detect malicious phishi
 
 🤝 Connect & Coding Profiles
 
-💼 LinkedIn: linkedin.com/in/basavaraj-h-63075a351
-
-🐙 GitHub: github.com/Basavaraj-Harijan
-
-🧩 LeetCode: leetcode.com/u/Basavaraj_Harijan
-
-💻 GeeksforGeeks: geeksforgeeks.org/user/basavarajharijan
-
 📧 Email: bascode31@gmail.com
 
 ⭐ "Consistency turns daily effort into mastery."
